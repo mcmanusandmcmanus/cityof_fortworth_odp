@@ -1,0 +1,14 @@
+# large source data (provided separately)
+CFW_Police_Crime_Data_Points.csv
+CFW_Police_Crime_Data_Points.geojson
+
+# derived outputs
+outputs/
+
+# python cache/artifacts
+__pycache__/
+*.pyc
+
+# editor cruft
+.vscode/
+.DS_Store
